@@ -1,6 +1,6 @@
 {
   "schemaVersion": 6,
-  "generatedAt": "2026-11-18T08:48:02.716141Z",
+  "generatedAt": "2026-12-04T07:14:03.259136Z",
   "repository": "andylee1890/reciter-resources",
   "posterIndex": {
     "path": "artwork/posters/index.json",
@@ -3474,6 +3474,136 @@
       "source": "https://www.tvmaze.com/shows/1605/through-the-wormhole",
       "sourceImage": "https://static.tvmaze.com/uploads/images/original_untouched/8/21801.jpg",
       "usedBy": "through-the-wormhole-s05-audio-v1"
+    },
+    {
+      "id": "new-concept-english-1-uk",
+      "kind": "textbook-cover",
+      "sourceType": "third-party-catalog-image",
+      "original": {
+        "path": "artwork/posters/new-concept-english-1-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-1-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-1-official.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-1-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-1-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-1-official.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.858
+        },
+        "sourceSize": {
+          "width": 343,
+          "height": 500
+        }
+      },
+      "source": "https://book.douban.com/subject/1006720/",
+      "sourceImage": "https://img3.doubanio.com/view/subject/l/public/s10401903.jpg",
+      "usedBy": "new-concept-english-1-uk-audio-v1"
+    },
+    {
+      "id": "new-concept-english-2-uk",
+      "kind": "textbook-cover",
+      "sourceType": "third-party-catalog-image",
+      "original": {
+        "path": "artwork/posters/new-concept-english-2-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-2-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-2-official.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-2-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-2-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-2-official.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.9025
+        },
+        "sourceSize": {
+          "width": 200,
+          "height": 277
+        }
+      },
+      "source": "https://book.douban.com/subject/1025721/",
+      "sourceImage": "https://img9.doubanio.com/view/subject/l/public/s1148774.jpg",
+      "usedBy": "new-concept-english-2-uk-audio-v1"
+    },
+    {
+      "id": "new-concept-english-3-uk",
+      "kind": "textbook-cover",
+      "sourceType": "third-party-catalog-image",
+      "original": {
+        "path": "artwork/posters/new-concept-english-3-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-3-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-3-official.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-3-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-3-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-3-official.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0017,
+          "width": 1.0,
+          "height": 0.8647
+        },
+        "sourceSize": {
+          "width": 404,
+          "height": 584
+        }
+      },
+      "source": "https://book.douban.com/subject/1039389/",
+      "sourceImage": "https://img1.doubanio.com/view/subject/l/public/s1072510.jpg",
+      "usedBy": "new-concept-english-3-uk-audio-v1"
+    },
+    {
+      "id": "new-concept-english-4-uk",
+      "kind": "textbook-cover",
+      "sourceType": "local-source-material",
+      "original": {
+        "path": "artwork/posters/new-concept-english-4.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-4.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-4.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-4.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-4.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-4.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.9057
+        },
+        "sourceSize": {
+          "width": 768,
+          "height": 1060
+        }
+      },
+      "usedBy": "new-concept-english-4-uk-audio-v1"
     },
     {
       "id": "oxford-reading-tree",
@@ -7585,6 +7715,59 @@
       "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/modern-family-s11-audio-v1"
     },
     {
+      "tag": "new-concept-english-1-uk-audio-v1",
+      "status": "finished",
+      "title": "新概念英语第1册（英音）",
+      "first_class": "教材课程",
+      "second_class": "新概念英语",
+      "third_class": "",
+      "author": "",
+      "createdAt": "2026-12-04 15:13:37 +0800",
+      "audioCount": 72,
+      "totalSizeMiB": 91.59,
+      "detailFile": "new-concept-english-1-uk-audio-v1.json",
+      "detailRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/release-records/new-concept-english-1-uk-audio-v1.json",
+      "poster": {
+        "id": "new-concept-english-1-uk",
+        "kind": "textbook-cover",
+        "sourceType": "third-party-catalog-image",
+        "original": {
+          "path": "artwork/posters/new-concept-english-1-official.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-1-official.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-1-official.webp"
+        },
+        "card": {
+          "path": "artwork/posters/card/new-concept-english-1-official.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-1-official.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-1-official.webp",
+          "mode": "crop",
+          "aspectRatio": "480:600",
+          "width": 480,
+          "height": 600,
+          "fit": "cover",
+          "crop": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 0.858
+          },
+          "sourceSize": {
+            "width": 343,
+            "height": 500
+          }
+        },
+        "source": "https://book.douban.com/subject/1006720/",
+        "sourceImage": "https://img3.doubanio.com/view/subject/l/public/s10401903.jpg"
+      },
+      "platforms": {
+        "githubRelease": {
+          "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-1-uk-audio-v1"
+        },
+        "mirrors": []
+      },
+      "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-1-uk-audio-v1"
+    },
+    {
       "tag": "new-concept-english-1-us-audio-v1",
       "status": "finished",
       "title": "新概念英语第1册（美音）",
@@ -7642,6 +7825,59 @@
         ]
       },
       "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-1-us-audio-v1"
+    },
+    {
+      "tag": "new-concept-english-2-uk-audio-v1",
+      "status": "finished",
+      "title": "新概念英语第2册（英音）",
+      "first_class": "教材课程",
+      "second_class": "新概念英语",
+      "third_class": "",
+      "author": "",
+      "createdAt": "2026-12-04 15:13:38 +0800",
+      "audioCount": 96,
+      "totalSizeMiB": 150.89,
+      "detailFile": "new-concept-english-2-uk-audio-v1.json",
+      "detailRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/release-records/new-concept-english-2-uk-audio-v1.json",
+      "poster": {
+        "id": "new-concept-english-2-uk",
+        "kind": "textbook-cover",
+        "sourceType": "third-party-catalog-image",
+        "original": {
+          "path": "artwork/posters/new-concept-english-2-official.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-2-official.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-2-official.webp"
+        },
+        "card": {
+          "path": "artwork/posters/card/new-concept-english-2-official.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-2-official.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-2-official.webp",
+          "mode": "crop",
+          "aspectRatio": "480:600",
+          "width": 480,
+          "height": 600,
+          "fit": "cover",
+          "crop": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 0.9025
+          },
+          "sourceSize": {
+            "width": 200,
+            "height": 277
+          }
+        },
+        "source": "https://book.douban.com/subject/1025721/",
+        "sourceImage": "https://img9.doubanio.com/view/subject/l/public/s1148774.jpg"
+      },
+      "platforms": {
+        "githubRelease": {
+          "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-2-uk-audio-v1"
+        },
+        "mirrors": []
+      },
+      "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-2-uk-audio-v1"
     },
     {
       "tag": "new-concept-english-2-us-audio-v1",
@@ -7703,6 +7939,59 @@
       "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-2-us-audio-v1"
     },
     {
+      "tag": "new-concept-english-3-uk-audio-v1",
+      "status": "finished",
+      "title": "新概念英语第3册（英音）",
+      "first_class": "教材课程",
+      "second_class": "新概念英语",
+      "third_class": "",
+      "author": "",
+      "createdAt": "2026-12-04 15:13:40 +0800",
+      "audioCount": 60,
+      "totalSizeMiB": 167.89,
+      "detailFile": "new-concept-english-3-uk-audio-v1.json",
+      "detailRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/release-records/new-concept-english-3-uk-audio-v1.json",
+      "poster": {
+        "id": "new-concept-english-3-uk",
+        "kind": "textbook-cover",
+        "sourceType": "third-party-catalog-image",
+        "original": {
+          "path": "artwork/posters/new-concept-english-3-official.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-3-official.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-3-official.webp"
+        },
+        "card": {
+          "path": "artwork/posters/card/new-concept-english-3-official.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-3-official.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-3-official.webp",
+          "mode": "crop",
+          "aspectRatio": "480:600",
+          "width": 480,
+          "height": 600,
+          "fit": "cover",
+          "crop": {
+            "x": 0.0,
+            "y": 0.0017,
+            "width": 1.0,
+            "height": 0.8647
+          },
+          "sourceSize": {
+            "width": 404,
+            "height": 584
+          }
+        },
+        "source": "https://book.douban.com/subject/1039389/",
+        "sourceImage": "https://img1.doubanio.com/view/subject/l/public/s1072510.jpg"
+      },
+      "platforms": {
+        "githubRelease": {
+          "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-3-uk-audio-v1"
+        },
+        "mirrors": []
+      },
+      "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-3-uk-audio-v1"
+    },
+    {
       "tag": "new-concept-english-3-us-audio-v1",
       "status": "finished",
       "title": "新概念英语第3册（美音）",
@@ -7760,6 +8049,57 @@
         ]
       },
       "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-3-us-audio-v1"
+    },
+    {
+      "tag": "new-concept-english-4-uk-audio-v1",
+      "status": "finished",
+      "title": "新概念英语第4册（英音）",
+      "first_class": "教材课程",
+      "second_class": "新概念英语",
+      "third_class": "",
+      "author": "",
+      "createdAt": "2026-12-04 15:13:41 +0800",
+      "audioCount": 48,
+      "totalSizeMiB": 141.12,
+      "detailFile": "new-concept-english-4-uk-audio-v1.json",
+      "detailRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/release-records/new-concept-english-4-uk-audio-v1.json",
+      "poster": {
+        "id": "new-concept-english-4-uk",
+        "kind": "textbook-cover",
+        "sourceType": "local-source-material",
+        "original": {
+          "path": "artwork/posters/new-concept-english-4.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-4.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-4.webp"
+        },
+        "card": {
+          "path": "artwork/posters/card/new-concept-english-4.webp",
+          "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-4.webp",
+          "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-4.webp",
+          "mode": "crop",
+          "aspectRatio": "480:600",
+          "width": 480,
+          "height": 600,
+          "fit": "cover",
+          "crop": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 0.9057
+          },
+          "sourceSize": {
+            "width": 768,
+            "height": 1060
+          }
+        }
+      },
+      "platforms": {
+        "githubRelease": {
+          "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-4-uk-audio-v1"
+        },
+        "mirrors": []
+      },
+      "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-4-uk-audio-v1"
     },
     {
       "tag": "new-concept-english-4-us-audio-v1",

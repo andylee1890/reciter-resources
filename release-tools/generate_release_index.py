@@ -111,7 +111,8 @@ def catalog_metadata(tag: str, fallback_title: str) -> dict[str, str]:
         return {"title": title, "first_class": "考试听力", "second_class": second_class, "third_class": third_class, "author": ""}
     if tag.startswith("new-concept-english-"):
         match = re.match(r"^new-concept-english-(\d+)-", tag)
-        title = f"新概念英语第{int(match.group(1))}册（美音）" if match else fallback_title
+        accent = "英音" if re.match(r"^new-concept-english-\d+-uk-audio-", tag) else "美音"
+        title = f"新概念英语第{int(match.group(1))}册（{accent}）" if match else fallback_title
         return {"title": title, "first_class": "教材课程", "second_class": "新概念英语", "third_class": "", "author": ""}
     if tag.startswith("american-accent-training-"):
         return {"title": fallback_title, "first_class": "教材课程", "second_class": "其他教材", "third_class": "", "author": ""}

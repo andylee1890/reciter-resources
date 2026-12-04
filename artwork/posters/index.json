@@ -3896,6 +3896,136 @@
       "usedBy": "through-the-wormhole-s05-audio-v1",
       "source": "https://www.tvmaze.com/shows/1605/through-the-wormhole",
       "sourceImage": "https://static.tvmaze.com/uploads/images/original_untouched/8/21801.jpg"
+    },
+    {
+      "id": "new-concept-english-1-uk",
+      "kind": "textbook-cover",
+      "sourceType": "third-party-catalog-image",
+      "original": {
+        "path": "artwork/posters/new-concept-english-1-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-1-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-1-official.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-1-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-1-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-1-official.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.858
+        },
+        "sourceSize": {
+          "width": 343,
+          "height": 500
+        }
+      },
+      "source": "https://book.douban.com/subject/1006720/",
+      "sourceImage": "https://img3.doubanio.com/view/subject/l/public/s10401903.jpg",
+      "usedBy": "new-concept-english-1-uk-audio-v1"
+    },
+    {
+      "id": "new-concept-english-2-uk",
+      "kind": "textbook-cover",
+      "sourceType": "third-party-catalog-image",
+      "original": {
+        "path": "artwork/posters/new-concept-english-2-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-2-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-2-official.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-2-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-2-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-2-official.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.9025
+        },
+        "sourceSize": {
+          "width": 200,
+          "height": 277
+        }
+      },
+      "source": "https://book.douban.com/subject/1025721/",
+      "sourceImage": "https://img9.doubanio.com/view/subject/l/public/s1148774.jpg",
+      "usedBy": "new-concept-english-2-uk-audio-v1"
+    },
+    {
+      "id": "new-concept-english-3-uk",
+      "kind": "textbook-cover",
+      "sourceType": "third-party-catalog-image",
+      "original": {
+        "path": "artwork/posters/new-concept-english-3-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-3-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-3-official.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-3-official.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-3-official.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-3-official.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0017,
+          "width": 1.0,
+          "height": 0.8647
+        },
+        "sourceSize": {
+          "width": 404,
+          "height": 584
+        }
+      },
+      "source": "https://book.douban.com/subject/1039389/",
+      "sourceImage": "https://img1.doubanio.com/view/subject/l/public/s1072510.jpg",
+      "usedBy": "new-concept-english-3-uk-audio-v1"
+    },
+    {
+      "id": "new-concept-english-4-uk",
+      "kind": "textbook-cover",
+      "sourceType": "local-source-material",
+      "original": {
+        "path": "artwork/posters/new-concept-english-4.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-4.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-4.webp"
+      },
+      "card": {
+        "path": "artwork/posters/card/new-concept-english-4.webp",
+        "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-4.webp",
+        "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-4.webp",
+        "mode": "crop",
+        "aspectRatio": "480:600",
+        "width": 480,
+        "height": 600,
+        "fit": "cover",
+        "crop": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.9057
+        },
+        "sourceSize": {
+          "width": 768,
+          "height": 1060
+        }
+      },
+      "usedBy": "new-concept-english-4-uk-audio-v1"
     }
   ]
 }

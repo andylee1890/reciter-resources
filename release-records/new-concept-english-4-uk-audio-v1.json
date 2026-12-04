@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 5,
+  "generatedAt": "2026-12-04T07:14:03.259136Z",
+  "tag": "new-concept-english-4-uk-audio-v1",
+  "title": "新概念英语第4册（英音）",
+  "repository": "andylee1890/reciter-resources",
+  "branch": "main",
+  "folder": "resources/NCE4-英音-(MP3+LRC)",
+  "createdAt": "2026-12-04 15:13:41 +0800",
+  "poster": {
+    "id": "new-concept-english-4-uk",
+    "kind": "textbook-cover",
+    "sourceType": "local-source-material",
+    "original": {
+      "path": "artwork/posters/new-concept-english-4.webp",
+      "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/new-concept-english-4.webp",
+      "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/new-concept-english-4.webp"
+    },
+    "card": {
+      "path": "artwork/posters/card/new-concept-english-4.webp",
+      "githubRaw": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/artwork/posters/card/new-concept-english-4.webp",
+      "jsDelivr": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/artwork/posters/card/new-concept-english-4.webp",
+      "mode": "crop",
+      "aspectRatio": "480:600",
+      "width": 480,
+      "height": 600,
+      "fit": "cover",
+      "crop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 0.9057
+      },
+      "sourceSize": {
+        "width": 768,
+        "height": 1060
+      }
+    }
+  },
+  "platforms": {
+    "githubRelease": {
+      "releaseUrl": "https://github.com/andylee1890/reciter-resources/releases/tag/new-concept-english-4-uk-audio-v1"
+    },
+    "mirrors": []
+  },
+  "audioCount": 48,
+  "totalSizeMiB": 141.12,
+  "audio": [
+    {
+      "name": "01－Finding Fossil Man.mp3",
+      "sizeMiB": 2.09,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/01-Finding.Fossil.Man.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/01%EF%BC%8DFinding%20Fossil%20Man.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/01%EF%BC%8DFinding%20Fossil%20Man.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/01%EF%BC%8DFinding%20Fossil%20Man.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/01%EF%BC%8DFinding%20Fossil%20Man.recx"
+        }
+      }
+    },
+    {
+      "name": "02－Spare That Spider.mp3",
+      "sizeMiB": 2.28,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/02-Spare.That.Spider.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/02%EF%BC%8DSpare%20That%20Spider.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/02%EF%BC%8DSpare%20That%20Spider.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/02%EF%BC%8DSpare%20That%20Spider.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/02%EF%BC%8DSpare%20That%20Spider.recx"
+        }
+      }
+    },
+    {
+      "name": "03－Matterhorn Man.mp3",
+      "sizeMiB": 2.27,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/03-Matterhorn.Man.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/03%EF%BC%8DMatterhorn%20Man.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/03%EF%BC%8DMatterhorn%20Man.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/03%EF%BC%8DMatterhorn%20Man.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/03%EF%BC%8DMatterhorn%20Man.recx"
+        }
+      }
+    },
+    {
+      "name": "04－Seeing Hands.mp3",
+      "sizeMiB": 2.25,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/04-Seeing.Hands.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/04%EF%BC%8DSeeing%20Hands.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/04%EF%BC%8DSeeing%20Hands.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/04%EF%BC%8DSeeing%20Hands.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/04%EF%BC%8DSeeing%20Hands.recx"
+        }
+      }
+    },
+    {
+      "name": "05－Youth.mp3",
+      "sizeMiB": 2.25,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/05-Youth.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/05%EF%BC%8DYouth.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/05%EF%BC%8DYouth.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/05%EF%BC%8DYouth.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/05%EF%BC%8DYouth.recx"
+        }
+      }
+    },
+    {
+      "name": "06－The Sporting Spirit.mp3",
+      "sizeMiB": 2.08,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/06-The.Sporting.Spirit.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/06%EF%BC%8DThe%20Sporting%20Spirit.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/06%EF%BC%8DThe%20Sporting%20Spirit.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/06%EF%BC%8DThe%20Sporting%20Spirit.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/06%EF%BC%8DThe%20Sporting%20Spirit.recx"
+        }
+      }
+    },
+    {
+      "name": "07－Bats.mp3",
+      "sizeMiB": 2.21,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/07-Bats.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/07%EF%BC%8DBats.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/07%EF%BC%8DBats.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/07%EF%BC%8DBats.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/07%EF%BC%8DBats.recx"
+        }
+      }
+    },
+    {
+      "name": "08－Trading Standards.mp3",
+      "sizeMiB": 2.2,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/08-Trading.Standards.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/08%EF%BC%8DTrading%20Standards.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/08%EF%BC%8DTrading%20Standards.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/08%EF%BC%8DTrading%20Standards.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/08%EF%BC%8DTrading%20Standards.recx"
+        }
+      }
+    },
+    {
+      "name": "09－Royal Espionage.mp3",
+      "sizeMiB": 2.31,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/09-Royal.Espionage.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/09%EF%BC%8DRoyal%20Espionage.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/09%EF%BC%8DRoyal%20Espionage.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/09%EF%BC%8DRoyal%20Espionage.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/09%EF%BC%8DRoyal%20Espionage.recx"
+        }
+      }
+    },
+    {
+      "name": "10－Silicon Valley.mp3",
+      "sizeMiB": 2.52,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/10-Silicon.Valley.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/10%EF%BC%8DSilicon%20Valley.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/10%EF%BC%8DSilicon%20Valley.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/10%EF%BC%8DSilicon%20Valley.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/10%EF%BC%8DSilicon%20Valley.recx"
+        }
+      }
+    },
+    {
+      "name": "11－How to Grow Old.mp3",
+      "sizeMiB": 2.31,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/11-How.to.Grow.Old.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/11%EF%BC%8DHow%20to%20Grow%20Old.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/11%EF%BC%8DHow%20to%20Grow%20Old.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/11%EF%BC%8DHow%20to%20Grow%20Old.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/11%EF%BC%8DHow%20to%20Grow%20Old.recx"
+        }
+      }
+    },
+    {
+      "name": "12－Banks and Their Customers.mp3",
+      "sizeMiB": 2.1,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/12-Banks.and.Their.Customers.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/12%EF%BC%8DBanks%20and%20Their%20Customers.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/12%EF%BC%8DBanks%20and%20Their%20Customers.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/12%EF%BC%8DBanks%20and%20Their%20Customers.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/12%EF%BC%8DBanks%20and%20Their%20Customers.recx"
+        }
+      }
+    },
+    {
+      "name": "13－The Search for Oil.mp3",
+      "sizeMiB": 2.02,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/13-The.Search.for.Oil.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/13%EF%BC%8DThe%20Search%20for%20Oil.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/13%EF%BC%8DThe%20Search%20for%20Oil.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/13%EF%BC%8DThe%20Search%20for%20Oil.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/13%EF%BC%8DThe%20Search%20for%20Oil.recx"
+        }
+      }
+    },
+    {
+      "name": "14－The Butterfly Effect.mp3",
+      "sizeMiB": 2.43,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/14-The.Butterfly.Effect.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/14%EF%BC%8DThe%20Butterfly%20Effect.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/14%EF%BC%8DThe%20Butterfly%20Effect.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/14%EF%BC%8DThe%20Butterfly%20Effect.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/14%EF%BC%8DThe%20Butterfly%20Effect.recx"
+        }
+      }
+    },
+    {
+      "name": "15－Secrecy in Industry.mp3",
+      "sizeMiB": 2.1,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/15-Secrecy.in.Industry.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/15%EF%BC%8DSecrecy%20in%20Industry.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/15%EF%BC%8DSecrecy%20in%20Industry.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/15%EF%BC%8DSecrecy%20in%20Industry.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/15%EF%BC%8DSecrecy%20in%20Industry.recx"
+        }
+      }
+    },
+    {
+      "name": "16－The Modern City.mp3",
+      "sizeMiB": 2.02,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/16-The.Modern.City.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/16%EF%BC%8DThe%20Modern%20City.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/16%EF%BC%8DThe%20Modern%20City.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/16%EF%BC%8DThe%20Modern%20City.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/16%EF%BC%8DThe%20Modern%20City.recx"
+        }
+      }
+    },
+    {
+      "name": "17－A Man-made Disease.mp3",
+      "sizeMiB": 2.6,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/17-A.Man-made.Disease.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/17%EF%BC%8DA%20Man-made%20Disease.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/17%EF%BC%8DA%20Man-made%20Disease.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/17%EF%BC%8DA%20Man-made%20Disease.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/17%EF%BC%8DA%20Man-made%20Disease.recx"
+        }
+      }
+    },
+    {
+      "name": "18－Porpoises.mp3",
+      "sizeMiB": 2.75,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/18-Porpoises.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/18%EF%BC%8DPorpoises.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/18%EF%BC%8DPorpoises.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/18%EF%BC%8DPorpoises.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/18%EF%BC%8DPorpoises.recx"
+        }
+      }
+    },
+    {
+      "name": "19－The Stuff of Dreams.mp3",
+      "sizeMiB": 2.85,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/19-The.Stuff.of.Dreams.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/19%EF%BC%8DThe%20Stuff%20of%20Dreams.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/19%EF%BC%8DThe%20Stuff%20of%20Dreams.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/19%EF%BC%8DThe%20Stuff%20of%20Dreams.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/19%EF%BC%8DThe%20Stuff%20of%20Dreams.recx"
+        }
+      }
+    },
+    {
+      "name": "20－Snake Poison.mp3",
+      "sizeMiB": 3.01,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/20-Snake.Poison.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/20%EF%BC%8DSnake%20Poison.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/20%EF%BC%8DSnake%20Poison.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/20%EF%BC%8DSnake%20Poison.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/20%EF%BC%8DSnake%20Poison.recx"
+        }
+      }
+    },
+    {
+      "name": "21－William S. Hart and the Early Western Film.mp3",
+      "sizeMiB": 2.73,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/21-William.S.Hart.and.the.Early.Western.Film.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/21%EF%BC%8DWilliam%20S.%20Hart%20and%20the%20Early%20Western%20Film.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/21%EF%BC%8DWilliam%20S.%20Hart%20and%20the%20Early%20Western%20Film.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/21%EF%BC%8DWilliam%20S.%20Hart%20and%20the%20Early%20Western%20Film.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/21%EF%BC%8DWilliam%20S.%20Hart%20and%20the%20Early%20Western%20Film.recx"
+        }
+      }
+    },
+    {
+      "name": "22－Knowledge and Progress.mp3",
+      "sizeMiB": 2.47,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/22-Knowledge.and.Progress.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/22%EF%BC%8DKnowledge%20and%20Progress.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/22%EF%BC%8DKnowledge%20and%20Progress.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/22%EF%BC%8DKnowledge%20and%20Progress.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/22%EF%BC%8DKnowledge%20and%20Progress.recx"
+        }
+      }
+    },
+    {
+      "name": "23－Bird Flight.mp3",
+      "sizeMiB": 2.44,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/23-Bird.Flight.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/23%EF%BC%8DBird%20Flight.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/23%EF%BC%8DBird%20Flight.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/23%EF%BC%8DBird%20Flight.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/23%EF%BC%8DBird%20Flight.recx"
+        }
+      }
+    },
+    {
+      "name": "24－Beauty.mp3",
+      "sizeMiB": 2.47,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/24-Beauty.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/24%EF%BC%8DBeauty.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/24%EF%BC%8DBeauty.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/24%EF%BC%8DBeauty.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/24%EF%BC%8DBeauty.recx"
+        }
+      }
+    },
+    {
+      "name": "25－Non-Auditory Effects of Noise.mp3",
+      "sizeMiB": 3.15,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/25-Non-Auditory.Effects.of.Noise.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/25%EF%BC%8DNon-Auditory%20Effects%20of%20Noise.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/25%EF%BC%8DNon-Auditory%20Effects%20of%20Noise.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/25%EF%BC%8DNon-Auditory%20Effects%20of%20Noise.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/25%EF%BC%8DNon-Auditory%20Effects%20of%20Noise.recx"
+        }
+      }
+    },
+    {
+      "name": "26－The Past Life of the Earth.mp3",
+      "sizeMiB": 3.1,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/26-The.Past.Life.of.the.Earth.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/26%EF%BC%8DThe%20Past%20Life%20of%20the%20Earth.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/26%EF%BC%8DThe%20Past%20Life%20of%20the%20Earth.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/26%EF%BC%8DThe%20Past%20Life%20of%20the%20Earth.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/26%EF%BC%8DThe%20Past%20Life%20of%20the%20Earth.recx"
+        }
+      }
+    },
+    {
+      "name": "27－The vasa.mp3",
+      "sizeMiB": 3.37,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/27-The.vasa.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/27%EF%BC%8DThe%20vasa.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/27%EF%BC%8DThe%20vasa.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/27%EF%BC%8DThe%20vasa.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/27%EF%BC%8DThe%20vasa.recx"
+        }
+      }
+    },
+    {
+      "name": "28－Patients and Doctors.mp3",
+      "sizeMiB": 2.9,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/28-Patients.and.Doctors.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/28%EF%BC%8DPatients%20and%20Doctors.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/28%EF%BC%8DPatients%20and%20Doctors.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/28%EF%BC%8DPatients%20and%20Doctors.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/28%EF%BC%8DPatients%20and%20Doctors.recx"
+        }
+      }
+    },
+    {
+      "name": "29－The Hovercraft.mp3",
+      "sizeMiB": 2.88,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/29-The.Hovercraft.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/29%EF%BC%8DThe%20Hovercraft.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/29%EF%BC%8DThe%20Hovercraft.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/29%EF%BC%8DThe%20Hovercraft.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/29%EF%BC%8DThe%20Hovercraft.recx"
+        }
+      }
+    },
+    {
+      "name": "30－Exploring the Sea-Floor.mp3",
+      "sizeMiB": 3.3,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/30-Exploring.the.Sea-Floor.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/30%EF%BC%8DExploring%20the%20Sea-Floor.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/30%EF%BC%8DExploring%20the%20Sea-Floor.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/30%EF%BC%8DExploring%20the%20Sea-Floor.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/30%EF%BC%8DExploring%20the%20Sea-Floor.recx"
+        }
+      }
+    },
+    {
+      "name": "31－The Sculptor Speaks.mp3",
+      "sizeMiB": 3.02,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/31-The.Sculptor.Speaks.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/31%EF%BC%8DThe%20Sculptor%20Speaks.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/31%EF%BC%8DThe%20Sculptor%20Speaks.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/31%EF%BC%8DThe%20Sculptor%20Speaks.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/31%EF%BC%8DThe%20Sculptor%20Speaks.recx"
+        }
+      }
+    },
+    {
+      "name": "32－Galileo Reborn.mp3",
+      "sizeMiB": 3.2,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/32-Galileo.Reborn.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/32%EF%BC%8DGalileo%20Reborn.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/32%EF%BC%8DGalileo%20Reborn.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/32%EF%BC%8DGalileo%20Reborn.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/32%EF%BC%8DGalileo%20Reborn.recx"
+        }
+      }
+    },
+    {
+      "name": "33－Education.mp3",
+      "sizeMiB": 3.23,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/33-Education.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/33%EF%BC%8DEducation.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/33%EF%BC%8DEducation.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/33%EF%BC%8DEducation.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/33%EF%BC%8DEducation.recx"
+        }
+      }
+    },
+    {
+      "name": "34－Adolescence.mp3",
+      "sizeMiB": 2.96,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/34-Adolescence.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/34%EF%BC%8DAdolescence.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/34%EF%BC%8DAdolescence.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/34%EF%BC%8DAdolescence.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/34%EF%BC%8DAdolescence.recx"
+        }
+      }
+    },
+    {
+      "name": "35－Space Odyssey.mp3",
+      "sizeMiB": 2.85,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/35-Space.Odyssey.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/35%EF%BC%8DSpace%20Odyssey.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/35%EF%BC%8DSpace%20Odyssey.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/35%EF%BC%8DSpace%20Odyssey.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/35%EF%BC%8DSpace%20Odyssey.recx"
+        }
+      }
+    },
+    {
+      "name": "36－The Cost of Government.mp3",
+      "sizeMiB": 3.25,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/36-The.Cost.of.Government.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/36%EF%BC%8DThe%20Cost%20of%20Government.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/36%EF%BC%8DThe%20Cost%20of%20Government.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/36%EF%BC%8DThe%20Cost%20of%20Government.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/36%EF%BC%8DThe%20Cost%20of%20Government.recx"
+        }
+      }
+    },
+    {
+      "name": "37－The Process of Ageing.mp3",
+      "sizeMiB": 3.75,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/37-The.Process.of.Ageing.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/37%EF%BC%8DThe%20Process%20of%20Ageing.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/37%EF%BC%8DThe%20Process%20of%20Ageing.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/37%EF%BC%8DThe%20Process%20of%20Ageing.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/37%EF%BC%8DThe%20Process%20of%20Ageing.recx"
+        }
+      }
+    },
+    {
+      "name": "38－Water and the Traveller.mp3",
+      "sizeMiB": 2.89,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/38-Water.and.the.Traveller.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/38%EF%BC%8DWater%20and%20the%20Traveller.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/38%EF%BC%8DWater%20and%20the%20Traveller.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/38%EF%BC%8DWater%20and%20the%20Traveller.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/38%EF%BC%8DWater%20and%20the%20Traveller.recx"
+        }
+      }
+    },
+    {
+      "name": "39－What Every Writer Wants.mp3",
+      "sizeMiB": 3.3,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/39-What.Every.Writer.Wants.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/39%EF%BC%8DWhat%20Every%20Writer%20Wants.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/39%EF%BC%8DWhat%20Every%20Writer%20Wants.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/39%EF%BC%8DWhat%20Every%20Writer%20Wants.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/39%EF%BC%8DWhat%20Every%20Writer%20Wants.recx"
+        }
+      }
+    },
+    {
+      "name": "40－Waves.mp3",
+      "sizeMiB": 2.67,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/40-Waves.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/40%EF%BC%8DWaves.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/40%EF%BC%8DWaves.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/40%EF%BC%8DWaves.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/40%EF%BC%8DWaves.recx"
+        }
+      }
+    },
+    {
+      "name": "41－Training Elephants.mp3",
+      "sizeMiB": 4.12,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/41-Training.Elephants.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/41%EF%BC%8DTraining%20Elephants.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/41%EF%BC%8DTraining%20Elephants.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/41%EF%BC%8DTraining%20Elephants.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/41%EF%BC%8DTraining%20Elephants.recx"
+        }
+      }
+    },
+    {
+      "name": "42－Recording an Earthquake.mp3",
+      "sizeMiB": 4.65,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/42-Recording.an.Earthquake.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/42%EF%BC%8DRecording%20an%20Earthquake.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/42%EF%BC%8DRecording%20an%20Earthquake.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/42%EF%BC%8DRecording%20an%20Earthquake.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/42%EF%BC%8DRecording%20an%20Earthquake.recx"
+        }
+      }
+    },
+    {
+      "name": "43－Are There Strangers in Space.mp3",
+      "sizeMiB": 4.65,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/43-Are.There.Strangers.in.Space.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/43%EF%BC%8DAre%20There%20Strangers%20in%20Space.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/43%EF%BC%8DAre%20There%20Strangers%20in%20Space.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/43%EF%BC%8DAre%20There%20Strangers%20in%20Space.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/43%EF%BC%8DAre%20There%20Strangers%20in%20Space.recx"
+        }
+      }
+    },
+    {
+      "name": "44－Patterns of Culture.mp3",
+      "sizeMiB": 4.64,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/44-Patterns.of.Culture.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/44%EF%BC%8DPatterns%20of%20Culture.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/44%EF%BC%8DPatterns%20of%20Culture.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/44%EF%BC%8DPatterns%20of%20Culture.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/44%EF%BC%8DPatterns%20of%20Culture.recx"
+        }
+      }
+    },
+    {
+      "name": "45－Of Men and Galaxies.mp3",
+      "sizeMiB": 4.12,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/45-Of.Men.and.Galaxies.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/45%EF%BC%8DOf%20Men%20and%20Galaxies.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/45%EF%BC%8DOf%20Men%20and%20Galaxies.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/45%EF%BC%8DOf%20Men%20and%20Galaxies.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/45%EF%BC%8DOf%20Men%20and%20Galaxies.recx"
+        }
+      }
+    },
+    {
+      "name": "46－Hobbies.mp3",
+      "sizeMiB": 4.41,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/46-Hobbies.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/46%EF%BC%8DHobbies.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/46%EF%BC%8DHobbies.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/46%EF%BC%8DHobbies.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/46%EF%BC%8DHobbies.recx"
+        }
+      }
+    },
+    {
+      "name": "47－The Great Escape.mp3",
+      "sizeMiB": 4.85,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/47-The.Great.Escape.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/47%EF%BC%8DThe%20Great%20Escape.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/47%EF%BC%8DThe%20Great%20Escape.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/47%EF%BC%8DThe%20Great%20Escape.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/47%EF%BC%8DThe%20Great%20Escape.recx"
+        }
+      }
+    },
+    {
+      "name": "48－Planning a Share Portfolio.mp3",
+      "sizeMiB": 3.11,
+      "audio": {
+        "githubRelease": "https://github.com/andylee1890/reciter-resources/releases/download/new-concept-english-4-uk-audio-v1/48-Planning.a.Share.Portfolio.mp3",
+        "mirrors": []
+      },
+      "sidecars": {
+        "githubRaw": {
+          "lrc": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/48%EF%BC%8DPlanning%20a%20Share%20Portfolio.lrc",
+          "recx": "https://raw.githubusercontent.com/andylee1890/reciter-resources/main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/48%EF%BC%8DPlanning%20a%20Share%20Portfolio.recx"
+        },
+        "jsDelivr": {
+          "lrc": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/48%EF%BC%8DPlanning%20a%20Share%20Portfolio.lrc",
+          "recx": "https://cdn.jsdelivr.net/gh/andylee1890/reciter-resources@main/resources/NCE4-%E8%8B%B1%E9%9F%B3-%28MP3%2BLRC%29/48%EF%BC%8DPlanning%20a%20Share%20Portfolio.recx"
+        }
+      }
+    }
+  ]
+}

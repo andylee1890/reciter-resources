@@ -1,103 +1,516 @@
 {
   "schemaVersion": 1,
   "resources": [
-    {"folder": "resources/FriendsS01", "tag": "friends-s01-audio-v1", "title": "Friends Season 01 Audio v1"},
-    {"folder": "resources/FriendsS02", "tag": "friends-s02-audio-v1", "title": "Friends Season 02 Audio v1"},
-    {"folder": "resources/FriendsS03", "tag": "friends-s03-audio-v1", "title": "Friends Season 03 Audio v1"},
-    {"folder": "resources/FriendsS04", "tag": "friends-s04-audio-v1", "title": "Friends Season 04 Audio v1"},
-    {"folder": "resources/FriendsS05", "tag": "friends-s05-audio-v1", "title": "Friends Season 05 Audio v1"},
-    {"folder": "resources/FriendsS06", "tag": "friends-s06-audio-v1", "title": "Friends Season 06 Audio v1"},
-    {"folder": "resources/FriendsS07", "tag": "friends-s07-audio-v1", "title": "Friends Season 07 Audio v1"},
-    {"folder": "resources/FriendsS08", "tag": "friends-s08-audio-v1", "title": "Friends Season 08 Audio v1"},
-    {"folder": "resources/FriendsS09", "tag": "friends-s09-audio-v1", "title": "Friends Season 09 Audio v1"},
-    {"folder": "resources/FriendsS10", "tag": "friends-s10-audio-v1", "title": "Friends Season 10 Audio v1"},
-    {"folder": "resources/NCE1-美音-(MP3+LRC)", "tag": "new-concept-english-1-us-audio-v1", "title": "New Concept English Book 1 American Audio v1"},
-    {"folder": "resources/NCE2-美音-(MP3+LRC)", "tag": "new-concept-english-2-us-audio-v1", "title": "New Concept English Book 2 American Audio v1"},
-    {"folder": "resources/NCE3-美音-(MP3+LRC)", "tag": "new-concept-english-3-us-audio-v1", "title": "New Concept English Book 3 American Audio v1"},
-    {"folder": "resources/NCE4-美音-(MP3+LRC)", "tag": "new-concept-english-4-us-audio-v1", "title": "New Concept English Book 4 American Audio v1"},
-    {"folder": "resources/TheOfficeS01", "tag": "the-office-us-s01-audio-v1", "title": "The Office US Season 01 Audio v1"},
-    {"folder": "resources/TheOfficeS02", "tag": "the-office-us-s02-audio-v1", "title": "The Office US Season 02 Audio v1"},
-    {"folder": "resources/TheOfficeS03", "tag": "the-office-us-s03-audio-v1", "title": "The Office US Season 03 Audio v1"},
-    {"folder": "resources/TheOfficeS04", "tag": "the-office-us-s04-audio-v1", "title": "The Office US Season 04 Audio v1"},
-    {"folder": "resources/TheOfficeS05", "tag": "the-office-us-s05-audio-v1", "title": "The Office US Season 05 Audio v1"},
-    {"folder": "resources/TheOfficeS06", "tag": "the-office-us-s06-audio-v1", "title": "The Office US Season 06 Audio v1"},
-    {"folder": "resources/TheOfficeS07", "tag": "the-office-us-s07-audio-v1", "title": "The Office US Season 07 Audio v1"},
-    {"folder": "resources/TheOfficeS08", "tag": "the-office-us-s08-audio-v1", "title": "The Office US Season 08 Audio v1"},
-    {"folder": "resources/TheOfficeS09", "tag": "the-office-us-s09-audio-v1", "title": "The Office US Season 09 Audio v1"},
-    {"folder": "resources/大臣首相-是大臣", "tag": "yes-minister-audio-v1", "title": "Yes Minister Audio v1"},
-    {"folder": "resources/大臣首相-是首相", "tag": "yes-prime-minister-audio-v1", "title": "Yes Prime Minister Audio v1"},
-    {"folder": "resources/生活大爆炸S01", "tag": "the-big-bang-theory-s01-audio-v1", "title": "The Big Bang Theory Season 01 Audio v1"},
-    {"folder": "resources/生活大爆炸S02", "tag": "the-big-bang-theory-s02-audio-v1", "title": "The Big Bang Theory Season 02 Audio v1"},
-    {"folder": "resources/生活大爆炸S03", "tag": "the-big-bang-theory-s03-audio-v1", "title": "The Big Bang Theory Season 03 Audio v1"},
-    {"folder": "resources/生活大爆炸S04", "tag": "the-big-bang-theory-s04-audio-v1", "title": "The Big Bang Theory Season 04 Audio v1"},
-    {"folder": "resources/生活大爆炸S05", "tag": "the-big-bang-theory-s05-audio-v1", "title": "The Big Bang Theory Season 05 Audio v1"},
-    {"folder": "resources/生活大爆炸S06", "tag": "the-big-bang-theory-s06-audio-v1", "title": "The Big Bang Theory Season 06 Audio v1"},
-    {"folder": "resources/生活大爆炸S07", "tag": "the-big-bang-theory-s07-audio-v1", "title": "The Big Bang Theory Season 07 Audio v1"},
-    {"folder": "resources/生活大爆炸S08", "tag": "the-big-bang-theory-s08-audio-v1", "title": "The Big Bang Theory Season 08 Audio v1"},
-    {"folder": "resources/生活大爆炸S09", "tag": "the-big-bang-theory-s09-audio-v1", "title": "The Big Bang Theory Season 09 Audio v1"},
-    {"folder": "resources/生活大爆炸S10", "tag": "the-big-bang-theory-s10-audio-v1", "title": "The Big Bang Theory Season 10 Audio v1"},
-    {"folder": "resources/生活大爆炸S11", "tag": "the-big-bang-theory-s11-audio-v1", "title": "The Big Bang Theory Season 11 Audio v1"},
-    {"folder": "resources/AAT", "tag": "american-accent-training-4e-audio-v1", "title": "American Accent Training 4e Audio", "audioDelivery": "githubReleaseParts"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅5", "tag": "cambridge-ielts-05-listening-v1", "title": "Cambridge IELTS 05 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅6", "tag": "cambridge-ielts-06-listening-v1", "title": "Cambridge IELTS 06 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅7", "tag": "cambridge-ielts-07-listening-v1", "title": "Cambridge IELTS 07 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅8", "tag": "cambridge-ielts-08-listening-v1", "title": "Cambridge IELTS 08 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅9", "tag": "cambridge-ielts-09-listening-v1", "title": "Cambridge IELTS 09 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅10", "tag": "cambridge-ielts-10-listening-v1", "title": "Cambridge IELTS 10 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅11", "tag": "cambridge-ielts-11-listening-v1", "title": "Cambridge IELTS 11 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅12", "tag": "cambridge-ielts-12-listening-v1", "title": "Cambridge IELTS 12 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅13", "tag": "cambridge-ielts-13-listening-v1", "title": "Cambridge IELTS 13 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅14", "tag": "cambridge-ielts-14-listening-v1", "title": "Cambridge IELTS 14 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅15", "tag": "cambridge-ielts-15-listening-v1", "title": "Cambridge IELTS 15 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅16", "tag": "cambridge-ielts-16-listening-v1", "title": "Cambridge IELTS 16 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅17", "tag": "cambridge-ielts-17-listening-v1", "title": "Cambridge IELTS 17 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅18", "tag": "cambridge-ielts-18-listening-v1", "title": "Cambridge IELTS 18 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅19", "tag": "cambridge-ielts-19-listening-v1", "title": "Cambridge IELTS 19 Listening v1"}
-    ,{"folder": "resources/剑桥雅思听力/剑雅20", "tag": "cambridge-ielts-20-listening-v1", "title": "Cambridge IELTS 20 Listening v1"}
-    ,{"folder": "resources/托福听力/对话", "tag": "toefl-listening-dialogues-v1", "title": "TOEFL Listening Dialogues v1"}
-    ,{"folder": "resources/托福听力/公告", "tag": "toefl-listening-announcements-v1", "title": "TOEFL Listening Announcements v1"}
-    ,{"folder": "resources/托福听力/学术讲座", "tag": "toefl-listening-lectures-v1", "title": "TOEFL Listening Lectures v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第01季", "tag": "modern-family-s01-audio-v1", "title": "Modern Family Season 01 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第02季", "tag": "modern-family-s02-audio-v1", "title": "Modern Family Season 02 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第03季", "tag": "modern-family-s03-audio-v1", "title": "Modern Family Season 03 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第04季", "tag": "modern-family-s04-audio-v1", "title": "Modern Family Season 04 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第05季", "tag": "modern-family-s05-audio-v1", "title": "Modern Family Season 05 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第06季", "tag": "modern-family-s06-audio-v1", "title": "Modern Family Season 06 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第07季", "tag": "modern-family-s07-audio-v1", "title": "Modern Family Season 07 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第08季", "tag": "modern-family-s08-audio-v1", "title": "Modern Family Season 08 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第09季", "tag": "modern-family-s09-audio-v1", "title": "Modern Family Season 09 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第10季", "tag": "modern-family-s10-audio-v1", "title": "Modern Family Season 10 Audio v1"}
-    ,{"folder": "resources/摩登家庭/摩登家庭 第11季", "tag": "modern-family-s11-audio-v1", "title": "Modern Family Season 11 Audio v1"}
-    ,{"folder": "resources/破产姐妹/破产姐妹 第01季", "tag": "2-broke-girls-s01-audio-v1", "title": "2 Broke Girls Season 01 Audio v1"}
-    ,{"folder": "resources/破产姐妹/破产姐妹 第02季", "tag": "2-broke-girls-s02-audio-v1", "title": "2 Broke Girls Season 02 Audio v1"}
-    ,{"folder": "resources/破产姐妹/破产姐妹 第03季", "tag": "2-broke-girls-s03-audio-v1", "title": "2 Broke Girls Season 03 Audio v1"}
-    ,{"folder": "resources/破产姐妹/破产姐妹 第04季", "tag": "2-broke-girls-s04-audio-v1", "title": "2 Broke Girls Season 04 Audio v1"}
-    ,{"folder": "resources/破产姐妹/破产姐妹 第05季", "tag": "2-broke-girls-s05-audio-v1", "title": "2 Broke Girls Season 05 Audio v1"}
-    ,{"folder": "resources/破产姐妹/破产姐妹 第06季", "tag": "2-broke-girls-s06-audio-v1", "title": "2 Broke Girls Season 06 Audio v1"}
-    ,{"folder": "resources/成长的烦恼/S01", "tag": "growing-pains-s01-audio-v1", "title": "Growing Pains Season 01 Audio v1"}
-    ,{"folder": "resources/成长的烦恼/S02", "tag": "growing-pains-s02-audio-v1", "title": "Growing Pains Season 02 Audio v1"}
-    ,{"folder": "resources/成长的烦恼/S03", "tag": "growing-pains-s03-audio-v1", "title": "Growing Pains Season 03 Audio v1"}
-    ,{"folder": "resources/成长的烦恼/S04", "tag": "growing-pains-s04-audio-v1", "title": "Growing Pains Season 04 Audio v1"}
-    ,{"folder": "resources/成长的烦恼/S05", "tag": "growing-pains-s05-audio-v1", "title": "Growing Pains Season 05 Audio v1"}
-    ,{"folder": "resources/成长的烦恼/S06", "tag": "growing-pains-s06-audio-v1", "title": "Growing Pains Season 06 Audio v1"}
-    ,{"folder": "resources/成长的烦恼/S07", "tag": "growing-pains-s07-audio-v1", "title": "Growing Pains Season 07 Audio v1"}
-    ,{"folder": "resources/考试/CET4听力真题", "tag": "cet4-listening-audio-v1", "title": "CET4听力"}
-    ,{"folder": "resources/考试/CET6听力真题", "tag": "cet6-listening-audio-v1", "title": "CET6听力"}
-    ,{"folder": "resources/考试/中考听力", "tag": "zhongkao-listening-audio-v1", "title": "中考听力"}
-    ,{"folder": "resources/考试/高考听力", "tag": "gaokao-listening-audio-v1", "title": "高考听力"}
-    ,{"folder": "resources/reading/Animal Farm", "tag": "graded-reading-animal-farm", "title": "动物农场 (Animal Farm)"}
-    ,{"folder": "resources/reading/Charlotte's Web", "tag": "graded-reading-charlottes-web", "title": "夏洛的网 (Charlotte's Web)"}
-    ,{"folder": "resources/reading/Great Expectations", "tag": "graded-reading-great-expectations", "title": "远大前程 (Great Expectations)"}
-    ,{"folder": "resources/reading/Jane Eyre", "tag": "graded-reading-jane-eyre", "title": "简·爱 (Jane Eyre)"}
-    ,{"folder": "resources/reading/Lord of the Flies", "tag": "graded-reading-lord-of-the-flies", "title": "蝇王 (Lord of the Flies)"}
-    ,{"folder": "resources/reading/Moby-Dick", "tag": "graded-reading-moby-dick", "title": "白鲸 (Moby-Dick)"}
-    ,{"folder": "resources/reading/Pride and Prejudice", "tag": "graded-reading-pride-and-prejudice", "title": "傲慢与偏见 (Pride and Prejudice)"}
-    ,{"folder": "resources/reading/The Hobbit", "tag": "graded-reading-the-hobbit", "title": "霍比特人 (The Hobbit)"}
-    ,{"folder": "resources/reading/Alice's Adventures in Wonderland", "tag": "graded-reading-alice-in-wonderland", "title": "爱丽丝梦游仙境 (Alice's Adventures in Wonderland)"}
-    ,{"folder": "resources/reading/Black Beauty", "tag": "graded-reading-black-beauty", "title": "黑骏马 (Black Beauty)"}
-    ,{"folder": "resources/reading/The Great Gatsby", "tag": "graded-reading-the-great-gatsby", "title": "了不起的盖茨比 (The Great Gatsby)"}
-    ,{"folder": "resources/reading/The Picture of Dorian Gray", "tag": "graded-reading-the-picture-of-dorian-gray", "title": "道林·格雷的画像 (The Picture of Dorian Gray)"}
-    ,{"folder": "resources/reading/The Secret Garden", "tag": "graded-reading-the-secret-garden", "title": "秘密花园 (The Secret Garden)"}
-    ,{"folder": "resources/reading/The Wonderful Wizard of Oz", "tag": "graded-reading-the-wonderful-wizard-of-oz", "title": "绿野仙踪 (The Wonderful Wizard of Oz)"}
+    {
+      "folder": "resources/FriendsS01",
+      "tag": "friends-s01-audio-v1",
+      "title": "Friends Season 01 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS02",
+      "tag": "friends-s02-audio-v1",
+      "title": "Friends Season 02 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS03",
+      "tag": "friends-s03-audio-v1",
+      "title": "Friends Season 03 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS04",
+      "tag": "friends-s04-audio-v1",
+      "title": "Friends Season 04 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS05",
+      "tag": "friends-s05-audio-v1",
+      "title": "Friends Season 05 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS06",
+      "tag": "friends-s06-audio-v1",
+      "title": "Friends Season 06 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS07",
+      "tag": "friends-s07-audio-v1",
+      "title": "Friends Season 07 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS08",
+      "tag": "friends-s08-audio-v1",
+      "title": "Friends Season 08 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS09",
+      "tag": "friends-s09-audio-v1",
+      "title": "Friends Season 09 Audio v1"
+    },
+    {
+      "folder": "resources/FriendsS10",
+      "tag": "friends-s10-audio-v1",
+      "title": "Friends Season 10 Audio v1"
+    },
+    {
+      "folder": "resources/NCE1-美音-(MP3+LRC)",
+      "tag": "new-concept-english-1-us-audio-v1",
+      "title": "New Concept English Book 1 American Audio v1"
+    },
+    {
+      "folder": "resources/NCE2-美音-(MP3+LRC)",
+      "tag": "new-concept-english-2-us-audio-v1",
+      "title": "New Concept English Book 2 American Audio v1"
+    },
+    {
+      "folder": "resources/NCE3-美音-(MP3+LRC)",
+      "tag": "new-concept-english-3-us-audio-v1",
+      "title": "New Concept English Book 3 American Audio v1"
+    },
+    {
+      "folder": "resources/NCE4-美音-(MP3+LRC)",
+      "tag": "new-concept-english-4-us-audio-v1",
+      "title": "New Concept English Book 4 American Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS01",
+      "tag": "the-office-us-s01-audio-v1",
+      "title": "The Office US Season 01 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS02",
+      "tag": "the-office-us-s02-audio-v1",
+      "title": "The Office US Season 02 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS03",
+      "tag": "the-office-us-s03-audio-v1",
+      "title": "The Office US Season 03 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS04",
+      "tag": "the-office-us-s04-audio-v1",
+      "title": "The Office US Season 04 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS05",
+      "tag": "the-office-us-s05-audio-v1",
+      "title": "The Office US Season 05 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS06",
+      "tag": "the-office-us-s06-audio-v1",
+      "title": "The Office US Season 06 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS07",
+      "tag": "the-office-us-s07-audio-v1",
+      "title": "The Office US Season 07 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS08",
+      "tag": "the-office-us-s08-audio-v1",
+      "title": "The Office US Season 08 Audio v1"
+    },
+    {
+      "folder": "resources/TheOfficeS09",
+      "tag": "the-office-us-s09-audio-v1",
+      "title": "The Office US Season 09 Audio v1"
+    },
+    {
+      "folder": "resources/大臣首相-是大臣",
+      "tag": "yes-minister-audio-v1",
+      "title": "Yes Minister Audio v1"
+    },
+    {
+      "folder": "resources/大臣首相-是首相",
+      "tag": "yes-prime-minister-audio-v1",
+      "title": "Yes Prime Minister Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S01",
+      "tag": "the-big-bang-theory-s01-audio-v1",
+      "title": "The Big Bang Theory Season 01 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S02",
+      "tag": "the-big-bang-theory-s02-audio-v1",
+      "title": "The Big Bang Theory Season 02 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S03",
+      "tag": "the-big-bang-theory-s03-audio-v1",
+      "title": "The Big Bang Theory Season 03 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S04",
+      "tag": "the-big-bang-theory-s04-audio-v1",
+      "title": "The Big Bang Theory Season 04 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S05",
+      "tag": "the-big-bang-theory-s05-audio-v1",
+      "title": "The Big Bang Theory Season 05 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S06",
+      "tag": "the-big-bang-theory-s06-audio-v1",
+      "title": "The Big Bang Theory Season 06 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S07",
+      "tag": "the-big-bang-theory-s07-audio-v1",
+      "title": "The Big Bang Theory Season 07 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S08",
+      "tag": "the-big-bang-theory-s08-audio-v1",
+      "title": "The Big Bang Theory Season 08 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S09",
+      "tag": "the-big-bang-theory-s09-audio-v1",
+      "title": "The Big Bang Theory Season 09 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S10",
+      "tag": "the-big-bang-theory-s10-audio-v1",
+      "title": "The Big Bang Theory Season 10 Audio v1"
+    },
+    {
+      "folder": "resources/生活大爆炸S11",
+      "tag": "the-big-bang-theory-s11-audio-v1",
+      "title": "The Big Bang Theory Season 11 Audio v1"
+    },
+    {
+      "folder": "resources/AAT",
+      "tag": "american-accent-training-4e-audio-v1",
+      "title": "American Accent Training 4e Audio",
+      "audioDelivery": "githubReleaseParts"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅5",
+      "tag": "cambridge-ielts-05-listening-v1",
+      "title": "Cambridge IELTS 05 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅6",
+      "tag": "cambridge-ielts-06-listening-v1",
+      "title": "Cambridge IELTS 06 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅7",
+      "tag": "cambridge-ielts-07-listening-v1",
+      "title": "Cambridge IELTS 07 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅8",
+      "tag": "cambridge-ielts-08-listening-v1",
+      "title": "Cambridge IELTS 08 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅9",
+      "tag": "cambridge-ielts-09-listening-v1",
+      "title": "Cambridge IELTS 09 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅10",
+      "tag": "cambridge-ielts-10-listening-v1",
+      "title": "Cambridge IELTS 10 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅11",
+      "tag": "cambridge-ielts-11-listening-v1",
+      "title": "Cambridge IELTS 11 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅12",
+      "tag": "cambridge-ielts-12-listening-v1",
+      "title": "Cambridge IELTS 12 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅13",
+      "tag": "cambridge-ielts-13-listening-v1",
+      "title": "Cambridge IELTS 13 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅14",
+      "tag": "cambridge-ielts-14-listening-v1",
+      "title": "Cambridge IELTS 14 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅15",
+      "tag": "cambridge-ielts-15-listening-v1",
+      "title": "Cambridge IELTS 15 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅16",
+      "tag": "cambridge-ielts-16-listening-v1",
+      "title": "Cambridge IELTS 16 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅17",
+      "tag": "cambridge-ielts-17-listening-v1",
+      "title": "Cambridge IELTS 17 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅18",
+      "tag": "cambridge-ielts-18-listening-v1",
+      "title": "Cambridge IELTS 18 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅19",
+      "tag": "cambridge-ielts-19-listening-v1",
+      "title": "Cambridge IELTS 19 Listening v1"
+    },
+    {
+      "folder": "resources/剑桥雅思听力/剑雅20",
+      "tag": "cambridge-ielts-20-listening-v1",
+      "title": "Cambridge IELTS 20 Listening v1"
+    },
+    {
+      "folder": "resources/托福听力/对话",
+      "tag": "toefl-listening-dialogues-v1",
+      "title": "TOEFL Listening Dialogues v1"
+    },
+    {
+      "folder": "resources/托福听力/公告",
+      "tag": "toefl-listening-announcements-v1",
+      "title": "TOEFL Listening Announcements v1"
+    },
+    {
+      "folder": "resources/托福听力/学术讲座",
+      "tag": "toefl-listening-lectures-v1",
+      "title": "TOEFL Listening Lectures v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第01季",
+      "tag": "modern-family-s01-audio-v1",
+      "title": "Modern Family Season 01 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第02季",
+      "tag": "modern-family-s02-audio-v1",
+      "title": "Modern Family Season 02 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第03季",
+      "tag": "modern-family-s03-audio-v1",
+      "title": "Modern Family Season 03 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第04季",
+      "tag": "modern-family-s04-audio-v1",
+      "title": "Modern Family Season 04 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第05季",
+      "tag": "modern-family-s05-audio-v1",
+      "title": "Modern Family Season 05 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第06季",
+      "tag": "modern-family-s06-audio-v1",
+      "title": "Modern Family Season 06 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第07季",
+      "tag": "modern-family-s07-audio-v1",
+      "title": "Modern Family Season 07 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第08季",
+      "tag": "modern-family-s08-audio-v1",
+      "title": "Modern Family Season 08 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第09季",
+      "tag": "modern-family-s09-audio-v1",
+      "title": "Modern Family Season 09 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第10季",
+      "tag": "modern-family-s10-audio-v1",
+      "title": "Modern Family Season 10 Audio v1"
+    },
+    {
+      "folder": "resources/摩登家庭/摩登家庭 第11季",
+      "tag": "modern-family-s11-audio-v1",
+      "title": "Modern Family Season 11 Audio v1"
+    },
+    {
+      "folder": "resources/破产姐妹/破产姐妹 第01季",
+      "tag": "2-broke-girls-s01-audio-v1",
+      "title": "2 Broke Girls Season 01 Audio v1"
+    },
+    {
+      "folder": "resources/破产姐妹/破产姐妹 第02季",
+      "tag": "2-broke-girls-s02-audio-v1",
+      "title": "2 Broke Girls Season 02 Audio v1"
+    },
+    {
+      "folder": "resources/破产姐妹/破产姐妹 第03季",
+      "tag": "2-broke-girls-s03-audio-v1",
+      "title": "2 Broke Girls Season 03 Audio v1"
+    },
+    {
+      "folder": "resources/破产姐妹/破产姐妹 第04季",
+      "tag": "2-broke-girls-s04-audio-v1",
+      "title": "2 Broke Girls Season 04 Audio v1"
+    },
+    {
+      "folder": "resources/破产姐妹/破产姐妹 第05季",
+      "tag": "2-broke-girls-s05-audio-v1",
+      "title": "2 Broke Girls Season 05 Audio v1"
+    },
+    {
+      "folder": "resources/破产姐妹/破产姐妹 第06季",
+      "tag": "2-broke-girls-s06-audio-v1",
+      "title": "2 Broke Girls Season 06 Audio v1"
+    },
+    {
+      "folder": "resources/成长的烦恼/S01",
+      "tag": "growing-pains-s01-audio-v1",
+      "title": "Growing Pains Season 01 Audio v1"
+    },
+    {
+      "folder": "resources/成长的烦恼/S02",
+      "tag": "growing-pains-s02-audio-v1",
+      "title": "Growing Pains Season 02 Audio v1"
+    },
+    {
+      "folder": "resources/成长的烦恼/S03",
+      "tag": "growing-pains-s03-audio-v1",
+      "title": "Growing Pains Season 03 Audio v1"
+    },
+    {
+      "folder": "resources/成长的烦恼/S04",
+      "tag": "growing-pains-s04-audio-v1",
+      "title": "Growing Pains Season 04 Audio v1"
+    },
+    {
+      "folder": "resources/成长的烦恼/S05",
+      "tag": "growing-pains-s05-audio-v1",
+      "title": "Growing Pains Season 05 Audio v1"
+    },
+    {
+      "folder": "resources/成长的烦恼/S06",
+      "tag": "growing-pains-s06-audio-v1",
+      "title": "Growing Pains Season 06 Audio v1"
+    },
+    {
+      "folder": "resources/成长的烦恼/S07",
+      "tag": "growing-pains-s07-audio-v1",
+      "title": "Growing Pains Season 07 Audio v1"
+    },
+    {
+      "folder": "resources/考试/CET4听力真题",
+      "tag": "cet4-listening-audio-v1",
+      "title": "CET4听力"
+    },
+    {
+      "folder": "resources/考试/CET6听力真题",
+      "tag": "cet6-listening-audio-v1",
+      "title": "CET6听力"
+    },
+    {
+      "folder": "resources/考试/中考听力",
+      "tag": "zhongkao-listening-audio-v1",
+      "title": "中考听力"
+    },
+    {
+      "folder": "resources/考试/高考听力",
+      "tag": "gaokao-listening-audio-v1",
+      "title": "高考听力"
+    },
+    {
+      "folder": "resources/reading/Animal Farm",
+      "tag": "graded-reading-animal-farm",
+      "title": "动物农场 (Animal Farm)"
+    },
+    {
+      "folder": "resources/reading/Charlotte's Web",
+      "tag": "graded-reading-charlottes-web",
+      "title": "夏洛的网 (Charlotte's Web)"
+    },
+    {
+      "folder": "resources/reading/Great Expectations",
+      "tag": "graded-reading-great-expectations",
+      "title": "远大前程 (Great Expectations)"
+    },
+    {
+      "folder": "resources/reading/Jane Eyre",
+      "tag": "graded-reading-jane-eyre",
+      "title": "简·爱 (Jane Eyre)"
+    },
+    {
+      "folder": "resources/reading/Lord of the Flies",
+      "tag": "graded-reading-lord-of-the-flies",
+      "title": "蝇王 (Lord of the Flies)"
+    },
+    {
+      "folder": "resources/reading/Moby-Dick",
+      "tag": "graded-reading-moby-dick",
+      "title": "白鲸 (Moby-Dick)"
+    },
+    {
+      "folder": "resources/reading/Pride and Prejudice",
+      "tag": "graded-reading-pride-and-prejudice",
+      "title": "傲慢与偏见 (Pride and Prejudice)"
+    },
+    {
+      "folder": "resources/reading/The Hobbit",
+      "tag": "graded-reading-the-hobbit",
+      "title": "霍比特人 (The Hobbit)"
+    },
+    {
+      "folder": "resources/reading/Alice's Adventures in Wonderland",
+      "tag": "graded-reading-alice-in-wonderland",
+      "title": "爱丽丝梦游仙境 (Alice's Adventures in Wonderland)"
+    },
+    {
+      "folder": "resources/reading/Black Beauty",
+      "tag": "graded-reading-black-beauty",
+      "title": "黑骏马 (Black Beauty)"
+    },
+    {
+      "folder": "resources/reading/The Great Gatsby",
+      "tag": "graded-reading-the-great-gatsby",
+      "title": "了不起的盖茨比 (The Great Gatsby)"
+    },
+    {
+      "folder": "resources/reading/The Picture of Dorian Gray",
+      "tag": "graded-reading-the-picture-of-dorian-gray",
+      "title": "道林·格雷的画像 (The Picture of Dorian Gray)"
+    },
+    {
+      "folder": "resources/reading/The Secret Garden",
+      "tag": "graded-reading-the-secret-garden",
+      "title": "秘密花园 (The Secret Garden)"
+    },
+    {
+      "folder": "resources/reading/The Wonderful Wizard of Oz",
+      "tag": "graded-reading-the-wonderful-wizard-of-oz",
+      "title": "绿野仙踪 (The Wonderful Wizard of Oz)"
+    },
+    {
+      "folder": "resources/NCE1-英音-(MP3+LRC)",
+      "tag": "new-concept-english-1-uk-audio-v1",
+      "title": "新概念英语第1册（英音）"
+    },
+    {
+      "folder": "resources/NCE2-英音-(MP3+LRC)",
+      "tag": "new-concept-english-2-uk-audio-v1",
+      "title": "新概念英语第2册（英音）"
+    },
+    {
+      "folder": "resources/NCE3-英音-(MP3+LRC)",
+      "tag": "new-concept-english-3-uk-audio-v1",
+      "title": "新概念英语第3册（英音）"
+    },
+    {
+      "folder": "resources/NCE4-英音-(MP3+LRC)",
+      "tag": "new-concept-english-4-uk-audio-v1",
+      "title": "新概念英语第4册（英音）"
+    }
   ]
 }
